@@ -1,0 +1,28 @@
+{
+  "dh": [
+    ["u", "Primary scalar field or depth-averaged horizontal fluid velocity", "m/s"],
+    ["h", "Total local fluid depth or lower-layer thickness", "m"],
+    ["ρ", "Optical intensity (squared modulus of ψ) or fluid density", "kg/m³"],
+    ["k", "Local spatial wavenumber of a modulated periodic wavetrain", "rad/m"],
+    ["ω", "Angular frequency of a periodic wavetrain (phase time rate −ω)", "rad/s"],
+    ["κ", "Inverse exponential decay length of a solitary wave tail", "1/m"],
+    ["Ω", "Linear dispersion relation ω(k, u) restricted to a simple wave", "rad/s"],
+    ["c_p", "Linear phase velocity ω / k", "m/s"],
+    ["c_g", "Linear group velocity ∂ω / ∂k", "m/s"],
+    ["s_L", "Trailing (left) edge velocity s⁻ of a dispersive shock wave", "m/s"],
+    ["s_R", "Leading (right) edge velocity s⁺ of a dispersive shock wave", "m/s"],
+    ["a_S", "Leading solitary wave amplitude above the adjacent background", "m"],
+    ["r_j", "Whitham modulation Riemann invariant (j = 1, 2, 3, or 4)", "m/s"],
+    ["m", "Elliptic parameter (squared modulus) of a cnoidal wavetrain (0 ⩽ m ⩽ 1)", "1"],
+    ["Bo", "Bond number σ / (ρ g h²) measuring capillarity relative to gravity", "1"],
+    ["Fr", "Upstream Froude number (U₀ − D) / √(g H₀) of a hydraulic bore", "1"],
+    ["Δ", "Jump magnitude or normalized depth ratio across an initial step", "1"],
+    ["k_z", "Zero-dispersion wavenumber where dispersion curvature vanishes", "rad/m"],
+    ["k_r", "Resonant Cherenkov wavenumber matching phase speed to front speed", "rad/m"],
+    ["L", "Phase-averaged Lagrangian density over one periodic wave cycle", "J/m"],
+    ["A", "Wave action density ∂L / ∂ω", "J·s/m"],
+    ["B", "Wave action flux −∂L / ∂k", "J"],
+    ["ω_2", "Stokes nonlinear frequency shift coefficient at order a²", "rad/(s·m²)"],
+    ["τ", "Dimensionless interfacial tension γ / (ρ₀ g′ D²) in two-layer MCC", "1"]
+  ]
+}

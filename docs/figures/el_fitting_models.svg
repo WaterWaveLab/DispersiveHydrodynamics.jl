@@ -1,0 +1,976 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 437.76 296.1" role="img" aria-label="Four pairs of edge speeds. The shaded extensions pass a loss of curvature or monotonicity. The black soliton precedes the saturation fold." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="el_fitting_models-figure_1">
+  <g id="el_fitting_models-patch_1">
+   <path d="M 0 296.1  L 437.76 296.1  L 437.76 0  L 0 0  L 0 296.1  z " fill="none" />
+  </g>
+  <g id="el_fitting_models-axes_1">
+   <g id="el_fitting_models-patch_2">
+    <path d="M 35.450563 129.370352  L 214.898408 129.370352  L 214.898408 36.913484  L 35.450563 36.913484  L 35.450563 129.370352  z " fill="none" />
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_1">
+    <g id="el_fitting_models-xtick_1">
+     <g id="el_fitting_models-line2d_1">
+      <defs>
+       <path id="el_fitting_models-m1ac8af61ce" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="35.450563" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_1">
+      <g transform="translate(28.909813 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="el_fitting_models-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="el_fitting_models-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_2">
+     <g id="el_fitting_models-line2d_2">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="77.269914" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_2">
+      <g transform="translate(70.729164 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_3">
+     <g id="el_fitting_models-line2d_3">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="108.905032" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_3">
+      <g transform="translate(104.247532 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_4">
+     <g id="el_fitting_models-line2d_4">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="150.724383" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_4">
+      <g transform="translate(144.183633 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_5">
+     <g id="el_fitting_models-line2d_5">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="182.359501" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_5">
+      <g transform="translate(177.702001 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_6">
+     <g id="el_fitting_models-line2d_6">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="213.99462" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_6">
+      <g transform="translate(212.11137 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_7">
+     <g transform="translate(98.969767 152.282742) scale(0.084 -0.084)" fill="#1c1c1c">
+      <defs>
+       <path id="el_fitting_models-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#el_fitting_models-LinLibertineO-54" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-72" transform="translate(59.699997 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-61" transform="translate(96.899994 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-6e" transform="translate(142.599991 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-73" transform="translate(196.799988 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-70" transform="translate(235.799973 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-6f" transform="translate(287.699966 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-72" transform="translate(338.09996 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(375.299957 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(406.899948 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-72" transform="translate(431.899933 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-61" transform="translate(469.09993 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(514.799927 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(546.399918 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-6f" transform="translate(573.499908 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_2">
+    <g id="el_fitting_models-ytick_1">
+     <g id="el_fitting_models-line2d_7">
+      <defs>
+       <path id="el_fitting_models-m371172a152" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="115.828872" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_8">
+      <g transform="translate(15.869063 118.655645) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_2">
+     <g id="el_fitting_models-line2d_8">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="97.150671" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_9">
+      <g transform="translate(15.869063 99.977445) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_3">
+     <g id="el_fitting_models-line2d_9">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="78.472471" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_10">
+      <g transform="translate(15.869063 81.299244) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_4">
+     <g id="el_fitting_models-line2d_10">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="59.79427" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_11">
+      <g transform="translate(15.869063 62.621043) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-37" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_5">
+     <g id="el_fitting_models-line2d_11">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="41.116069" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_12">
+      <g transform="translate(15.869063 43.942843) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_13">
+     <g transform="translate(10.902938 93.23898) rotate(-90) scale(0.084 -0.084)" fill="#1c1c1c">
+      <defs>
+       <path id="el_fitting_models-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#el_fitting_models-LinLibertineO-53" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(145.099976 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(189.799973 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-patch_3">
+    <path d="M 82.264641 129.370352  L 35.450563 129.370352  L 35.450563 36.913484  L 82.264641 36.913484  z " clip-path="url(#el_fitting_models-pe2db655c67)" fill="#f1ebdd" stroke="#f1ebdd" stroke-linejoin="miter" />
+   </g>
+   <g id="el_fitting_models-line2d_12">
+    <path d="M 82.264641 129.370352  L 82.264641 36.913484  " clip-path="url(#el_fitting_models-pe2db655c67)" fill="none" stroke-dasharray="1.05,1.7325" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.05" />
+   </g>
+   <g id="el_fitting_models-line2d_13">
+    <path d="M 213.99462 41.116069  L 213.765848 41.861744  L 213.535924 42.604512  L 213.304836 43.344372  L 213.072571 44.081322  L 212.839119 44.815361  L 212.604467 45.546488  L 212.368601 46.2747  L 212.131511 46.999996  L 211.893182 47.722376  L 211.653602 48.441836  L 211.412758 49.158377  L 211.170637 49.871995  L 210.927224 50.58269  L 210.682506 51.29046  L 210.436468 51.995304  L 210.189097 52.697218  L 209.940378 53.396203  L 209.690296 54.092256  L 209.438837 54.785375  L 209.185984 55.475559  L 208.931722 56.162806  L 208.676036 56.847113  L 208.41891 57.52848  L 208.160326 58.206904  L 207.90027 58.882384  L 207.638723 59.554917  L 207.375668 60.224501  L 207.111089 60.891135  L 206.844967 61.554817  L 206.577284 62.215544  L 206.308021 62.873314  L 206.037161 63.528126  L 205.764684 64.179977  L 205.49057 64.828865  L 205.214799 65.474788  L 204.937353 66.117743  L 204.658209 66.757729  L 204.377348 67.394742  L 204.094747 68.028781  L 203.810386 68.659844  L 203.524242 69.287927  L 203.236293 69.913029  L 202.946515 70.535147  L 202.654886 71.154278  L 202.361381 71.770419  L 202.065977 72.38357  L 201.768648 72.993725  L 201.469369 73.600884  L 201.168115 74.205042  L 200.864859 74.806198  L 200.559575 75.404349  L 200.252235 75.999491  L 199.942811 76.591622  L 199.631275 77.180739  L 199.317598 77.766838  L 199.00175 78.349917  L 198.683702 78.929972  L 198.363421 79.507001  L 198.040876 80.081  L 197.716036 80.651965  L 197.388868 81.219894  L 197.059337 81.784783  L 196.727409 82.346629  L 196.39305 82.905427  L 196.056223 83.461175  L 195.716892 84.013868  L 195.375019 84.563504  L 195.030566 85.110077  L 194.683494 85.653585  L 194.333761 86.194023  L 193.981329 86.731388  L 193.626153 87.265674  L 193.268192 87.796879  L 192.907401 88.324997  L 192.543735 88.850024  L 192.177148 89.371957  L 191.807593 89.89079  L 191.43502 90.406519  L 191.059382 90.919139  L 190.680626 91.428645  L 190.2987 91.935032  L 189.913552 92.438296  L 189.525126 92.938431  L 189.133365 93.435432  L 188.738212 93.929294  L 188.339609 94.420012  L 187.937493 94.907579  L 187.531803 95.39199  L 187.122475 95.873239  L 186.709442 96.351321  L 186.292637 96.826229  L 185.87199 97.297957  L 185.447431 97.766499  L 185.018884 98.231848  L 184.586276 98.693998  L 184.149528 99.152942  L 183.70856 99.608672  L 183.26329 100.061183  L 182.813633 100.510466  L 182.359501 100.956514  L 181.900806 101.399319  L 181.437453 101.838874  L 180.969348 102.275171  L 180.496393 102.708201  L 180.018484 103.137956  L 179.535519 103.564427  L 179.047388 103.987606  L 178.553979 104.407483  L 178.055178 104.824049  L 177.550866 105.237294  L 177.040918 105.647209  L 176.525208 106.053784  L 176.003605 106.457007  L 175.475971 106.856869  L 174.942165 107.253357  L 174.402043 107.646462  L 173.855452 108.036171  L 173.302235 108.422473  L 172.74223 108.805354  L 172.175268 109.184802  L 171.601175 109.560805  L 171.019768 109.933348  L 170.430859 110.302418  L 169.834251 110.668  L 169.229741 111.03008  L 168.617117 111.388642  L 167.996157 111.74367  L 167.366632 112.095148  L 166.728303 112.443059  L 166.080918 112.787385  L 165.424219 113.128109  L 164.757932 113.465212  L 164.081774 113.798673  L 163.395448 114.128474  L 162.698643 114.454593  L 161.991035 114.777009  L 161.272283 115.095698  L 160.54203 115.410638  L 159.799902 115.721804  L 159.045508 116.029171  L 158.278434 116.332713  L 157.498247 116.632402  L 156.704491 116.92821  L 155.896685 117.220106  L 155.074324 117.508061  L 154.236872 117.79204  L 153.383766 118.07201  L 152.51441 118.347936  L 151.628172 118.61978  L 150.724383 118.887503  L 149.802335 119.151064  L 148.861275 119.41042  L 147.900401 119.665526  L 146.918861 119.916333  L 145.915748 120.162791  L 144.89009 120.404848  L 143.840853 120.642446  L 142.766925 120.875527  L 141.667117 121.104028  L 140.54015 121.327882  L 139.38465 121.547017  L 138.199133 121.761358  L 136.981999 121.970825  L 135.731514 122.175332  L 134.4458 122.374785  L 133.122814 122.569087  L 131.76033 122.758131  L 130.355917 122.941803  L 128.906912 123.119979  L 127.41039 123.292526  L 125.863129 123.459299  L 124.261567 123.620139  L 122.601754 123.774874  L 120.879292 123.923315  L 119.089265 124.065256  L 117.226156 124.200465  L 115.283743 124.328691  L 113.254972 124.449649  L 111.131807 124.563023  L 108.905032 124.668458  L 106.564015 124.765551  L 104.096396 124.853842  L 101.487696 124.932806  L 98.720799 125.001833  L 95.775272 125.060213  L 92.626449 125.107107  L 89.244174 125.141516  L 85.591038 125.16223  L 81.619854 125.167767  L 77.269914 125.156269  L 72.461278 125.125368  L 67.085681 125.071959  L 60.991331 124.991837  L 53.95592 124.879084  L 45.634796 124.724911  L 35.450563 124.515305  " clip-path="url(#el_fitting_models-pe2db655c67)" fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-line2d_14">
+    <path d="M 213.99462 41.116069  L 213.765848 41.24066  L 213.535924 41.36539  L 213.304836 41.490259  L 213.072571 41.615269  L 212.839119 41.74042  L 212.604467 41.865713  L 212.368601 41.991149  L 212.131511 42.116727  L 211.893182 42.24245  L 211.653602 42.368318  L 211.412758 42.494332  L 211.170637 42.620491  L 210.927224 42.746798  L 210.682506 42.873253  L 210.436468 42.999857  L 210.189097 43.126609  L 209.940378 43.253512  L 209.690296 43.380567  L 209.438837 43.507772  L 209.185984 43.635131  L 208.931722 43.762643  L 208.676036 43.89031  L 208.41891 44.018131  L 208.160326 44.146109  L 207.90027 44.274243  L 207.638723 44.402535  L 207.375668 44.530985  L 207.111089 44.659596  L 206.844967 44.788366  L 206.577284 44.917298  L 206.308021 45.046391  L 206.037161 45.175648  L 205.764684 45.305069  L 205.49057 45.434654  L 205.214799 45.564406  L 204.937353 45.694324  L 204.658209 45.82441  L 204.377348 45.954664  L 204.094747 46.085089  L 203.810386 46.215683  L 203.524242 46.34645  L 203.236293 46.477389  L 202.946515 46.608502  L 202.654886 46.739789  L 202.361381 46.871252  L 202.065977 47.002892  L 201.768648 47.13471  L 201.469369 47.266707  L 201.168115 47.398883  L 200.864859 47.531241  L 200.559575 47.663781  L 200.252235 47.796504  L 199.942811 47.929411  L 199.631275 48.062504  L 199.317598 48.195784  L 199.00175 48.329251  L 198.683702 48.462907  L 198.363421 48.596754  L 198.040876 48.730792  L 197.716036 48.865022  L 197.388868 48.999446  L 197.059337 49.134065  L 196.727409 49.268881  L 196.39305 49.403894  L 196.056223 49.539106  L 195.716892 49.674517  L 195.375019 49.810131  L 195.030566 49.945947  L 194.683494 50.081967  L 194.333761 50.218192  L 193.981329 50.354624  L 193.626153 50.491265  L 193.268192 50.628114  L 192.907401 50.765175  L 192.543735 50.902448  L 192.177148 51.039935  L 191.807593 51.177638  L 191.43502 51.315556  L 191.059382 51.453694  L 190.680626 51.592051  L 190.2987 51.730629  L 189.913552 51.86943  L 189.525126 52.008455  L 189.133365 52.147706  L 188.738212 52.287185  L 188.339609 52.426893  L 187.937493 52.566832  L 187.531803 52.707004  L 187.122475 52.84741  L 186.709442 52.988051  L 186.292637 53.12893  L 185.87199 53.270049  L 185.447431 53.411408  L 185.018884 53.553011  L 184.586276 53.694858  L 184.149528 53.836952  L 183.70856 53.979294  L 183.26329 54.121887  L 182.813633 54.264731  L 182.359501 54.40783  L 181.900806 54.551185  L 181.437453 54.694798  L 180.969348 54.838672  L 180.496393 54.982807  L 180.018484 55.127207  L 179.535519 55.271872  L 179.047388 55.416807  L 178.553979 55.562012  L 178.055178 55.707489  L 177.550866 55.853242  L 177.040918 55.999271  L 176.525208 56.145581  L 176.003605 56.292171  L 175.475971 56.439047  L 174.942165 56.586208  L 174.402043 56.733658  L 173.855452 56.8814  L 173.302235 57.029435  L 172.74223 57.177767  L 172.175268 57.326398  L 171.601175 57.47533  L 171.019768 57.624566  L 170.430859 57.774108  L 169.834251 57.92396  L 169.229741 58.074124  L 168.617117 58.224603  L 167.996157 58.3754  L 167.366632 58.526517  L 166.728303 58.677958  L 166.080918 58.829725  L 165.424219 58.981821  L 164.757932 59.13425  L 164.081774 59.287015  L 163.395448 59.440118  L 162.698643 59.593563  L 161.991035 59.747353  L 161.272283 59.901492  L 160.54203 60.055982  L 159.799902 60.210828  L 159.045508 60.366032  L 158.278434 60.521598  L 157.498247 60.67753  L 156.704491 60.833832  L 155.896685 60.990506  L 155.074324 61.147558  L 154.236872 61.30499  L 153.383766 61.462806  L 152.51441 61.621011  L 151.628172 61.779609  L 150.724383 61.938603  L 149.802335 62.097998  L 148.861275 62.257798  L 147.900401 62.418008  L 146.918861 62.578631  L 145.915748 62.739673  L 144.89009 62.901137  L 143.840853 63.063029  L 142.766925 63.225353  L 141.667117 63.388114  L 140.54015 63.551318  L 139.38465 63.714968  L 138.199133 63.87907  L 136.981999 64.04363  L 135.731514 64.208652  L 134.4458 64.374143  L 133.122814 64.540107  L 131.76033 64.70655  L 130.355917 64.873478  L 128.906912 65.040898  L 127.41039 65.208814  L 125.863129 65.377233  L 124.261567 65.546161  L 122.601754 65.715605  L 120.879292 65.885571  L 119.089265 66.056066  L 117.226156 66.227097  L 115.283743 66.39867  L 113.254972 66.570793  L 111.131807 66.743473  L 108.905032 66.916717  L 106.564015 67.090533  L 104.096396 67.264929  L 101.487696 67.439912  L 98.720799 67.615492  L 95.775272 67.791675  L 92.626449 67.968471  L 89.244174 68.145889  L 85.591038 68.323937  L 81.619854 68.502625  L 77.269914 68.681961  L 72.461278 68.861956  L 67.085681 69.04262  L 60.991331 69.223962  L 53.95592 69.405993  L 45.634796 69.588724  L 35.450563 69.772166  " clip-path="url(#el_fitting_models-pe2db655c67)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="el_fitting_models-patch_4">
+    <path d="M 35.450563 129.370352  L 35.450563 36.913484  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-patch_5">
+    <path d="M 35.450563 129.370352  L 214.898408 129.370352  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-text_14">
+    <g transform="translate(35.450563 32.913484) scale(0.085 -0.085)" fill="#17365d">
+     <defs>
+      <path id="el_fitting_models-LinLibertineOB-28" d="M 230 1619  C 230 1331 262 -109 1715 -1363  L 1907 -1158  C 1702 -928 966 -70 966 1619  C 966 3309 1715 4166 1907 4390  L 1728 4608  C 890 3885 230 2784 230 1619  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-61" d="M 1888 307  C 1933 51 2106 -64 2387 -64  C 2739 -64 2989 70 3226 294  C 3206 365 3181 416 3110 474  C 3027 410 2963 384 2842 384  C 2701 384 2662 499 2662 813  L 2675 1734  C 2675 2656 2106 2842 1581 2842  C 1114 2842 390 2573 390 2150  C 390 1965 467 1824 723 1824  C 947 1824 1120 1965 1120 2125  C 1120 2208 1075 2317 1088 2426  C 1101 2496 1146 2573 1363 2573  C 1632 2573 1856 2458 1856 1645  L 1427 1510  C 749 1299 282 1114 282 608  C 282 166 525 -64 1082 -64  C 1267 -64 1638 141 1850 307  L 1888 307  z M 1856 1395  L 1856 550  C 1696 422 1536 320 1421 320  C 1146 320 1050 506 1050 704  C 1050 941 1069 1133 1523 1286  L 1856 1395  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-29" d="M 1786 1606  C 1786 1894 1754 3334 301 4589  L 109 4384  C 314 4154 1050 3296 1050 1606  C 1050 -83 301 -941 109 -1165  L 288 -1382  C 1126 -659 1786 442 1786 1606  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-20" transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-42" d="M 1549 3597  C 1549 3782 1581 3872 1997 3872  C 2291 3872 2650 3757 2650 3130  C 2650 2618 2362 2406 1907 2406  L 1549 2406  L 1549 3597  z M 1549 2138  L 2003 2138  C 2662 2138 2950 1747 2950 1197  C 2950 813 2816 256 1971 256  C 1587 256 1549 352 1549 538  L 1549 2138  z M 1107 4128  C 851 4128 122 4141 122 4141  C 58 4102 58 3962 122 3923  C 474 3904 653 3878 653 3347  L 653 781  C 653 250 474 224 122 205  C 58 166 58 26 122 -13  C 122 -13 851 0 1107 0  C 1363 0 1773 -13 2157 -13  C 3469 -13 3891 538 3891 1190  C 3891 1754 3610 2118 2931 2298  L 2931 2310  C 3277 2464 3546 2816 3546 3142  C 3546 3584 3302 4141 2016 4141  C 1696 4141 1306 4128 1107 4128  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-4d" d="M 4237 742  C 4269 224 4250 224 3834 205  C 3795 166 3795 26 3834 -13  C 4134 -6 4710 0 4902 0  C 5094 0 5382 -6 5600 -13  C 5638 26 5638 166 5600 205  C 5165 224 5139 243 5107 774  L 4915 3469  C 4890 3814 4922 3898 5357 3923  C 5395 3962 5395 4102 5357 4141  L 4070 4128  L 2854 1286  L 2822 1286  L 1677 4128  L 365 4141  C 326 4102 326 3962 365 3923  C 806 3898 845 3891 800 3411  L 538 774  C 506 390 429 237 64 205  C 26 166 26 26 64 -13  C 256 -6 461 0 614 0  C 768 0 1152 -6 1344 -13  C 1382 26 1382 166 1344 205  C 922 237 883 422 922 787  L 1088 3187  L 1114 3187  L 2374 32  C 2387 -19 2464 -51 2502 -51  C 2541 -51 2598 -32 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineOB-28" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-61" transform="translate(31.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-29" transform="translate(82.099976 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(113.59996 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(138.599945 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-42" transform="translate(163.59993 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-42" transform="translate(228.999924 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-4d" transform="translate(294.399918 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="el_fitting_models-axes_2">
+   <g id="el_fitting_models-patch_6">
+    <path d="M 253.272154 129.370352  L 432.72 129.370352  L 432.72 36.913484  L 253.272154 36.913484  L 253.272154 129.370352  z " fill="none" />
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_3">
+    <g id="el_fitting_models-xtick_7">
+     <g id="el_fitting_models-line2d_15">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="278.334703" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_15">
+      <g transform="translate(276.451453 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_8">
+     <g id="el_fitting_models-line2d_16">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="328.459799" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_16">
+      <g transform="translate(326.576549 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_9">
+     <g id="el_fitting_models-line2d_17">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="378.584896" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_17">
+      <g transform="translate(376.701646 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-36" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_10">
+     <g id="el_fitting_models-line2d_18">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="428.709992" y="129.370352" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_18">
+      <g transform="translate(426.826742 141.523898) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-38" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_19">
+     <g transform="translate(325.603483 152.282742) scale(0.084 -0.084)" fill="#1c1c1c">
+      <defs>
+       <path id="el_fitting_models-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#el_fitting_models-LinLibertineO-41" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-72" transform="translate(69.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(106.699982 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-61" transform="translate(151.399979 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(197.099976 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-72" transform="translate(222.09996 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-61" transform="translate(259.299957 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(304.999954 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(336.599945 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-6f" transform="translate(363.699936 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_4">
+    <g id="el_fitting_models-ytick_6">
+     <g id="el_fitting_models-line2d_19">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="125.717394" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_20">
+      <g transform="translate(238.550654 128.544167) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-2212" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_7">
+     <g id="el_fitting_models-line2d_20">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="107.046257" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_21">
+      <g transform="translate(243.005654 109.873031) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_8">
+     <g id="el_fitting_models-line2d_21">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="88.375121" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_22">
+      <g transform="translate(243.005654 91.201895) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_9">
+     <g id="el_fitting_models-line2d_22">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="69.703985" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_23">
+      <g transform="translate(243.005654 72.530758) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_10">
+     <g id="el_fitting_models-line2d_23">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="51.032849" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_24">
+      <g transform="translate(243.005654 53.859622) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-36" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_25">
+     <g transform="translate(233.584529 93.23898) rotate(-90) scale(0.084 -0.084)" fill="#1c1c1c">
+      <use xlink:href="#el_fitting_models-LinLibertineO-53" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(145.099976 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(189.799973 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-patch_7">
+    <path d="M 388.609915 129.370352  L 428.709992 129.370352  L 428.709992 36.913484  L 388.609915 36.913484  z " clip-path="url(#el_fitting_models-p651af1f0c3)" fill="#f1ebdd" stroke="#f1ebdd" stroke-linejoin="miter" />
+   </g>
+   <g id="el_fitting_models-line2d_24">
+    <path d="M 388.609915 129.370352  L 388.609915 36.913484  " clip-path="url(#el_fitting_models-p651af1f0c3)" fill="none" stroke-dasharray="1.05,1.7325" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.05" />
+   </g>
+   <g id="el_fitting_models-line2d_25">
+    <path d="M 253.272154 88.375121  L 254.44174 89.228824  L 255.611326 90.04901  L 256.780911 90.838045  L 257.950497 91.598048  L 259.120082 92.330923  L 260.289668 93.038391  L 261.459254 93.722009  L 262.628839 94.383196  L 263.798425 95.023244  L 264.96801 95.643336  L 266.137596 96.244559  L 267.307181 96.82791  L 268.476767 97.394311  L 269.646353 97.944614  L 270.815938 98.479607  L 271.985524 99.000022  L 273.155109 99.50654  L 274.324695 99.999796  L 275.494281 100.480381  L 276.663866 100.94885  L 277.833452 101.405721  L 279.003037 101.851479  L 280.172623 102.286582  L 281.342208 102.711458  L 282.511794 103.126512  L 283.68138 103.532125  L 284.850965 103.928657  L 286.020551 104.316447  L 287.190136 104.695818  L 288.359722 105.067072  L 289.529308 105.4305  L 290.698893 105.786374  L 291.868479 106.134955  L 293.038064 106.47649  L 294.20765 106.811214  L 295.377236 107.139351  L 296.546821 107.461115  L 297.716407 107.776708  L 298.885992 108.086325  L 300.055578 108.390151  L 301.225163 108.688364  L 302.394749 108.981132  L 303.564335 109.268619  L 304.73392 109.550979  L 305.903506 109.828362  L 307.073091 110.100909  L 308.242677 110.368758  L 309.412263 110.63204  L 310.581848 110.890881  L 311.751434 111.145402  L 312.921019 111.39572  L 314.090605 111.641947  L 315.26019 111.884191  L 316.429776 112.122555  L 317.599362 112.357139  L 318.768947 112.588041  L 319.938533 112.815352  L 321.108118 113.039162  L 322.277704 113.259558  L 323.44729 113.476623  L 324.616875 113.690438  L 325.786461 113.901081  L 326.956046 114.108626  L 328.125632 114.313146  L 329.295217 114.514712  L 330.464803 114.713392  L 331.634389 114.909251  L 332.803974 115.102353  L 333.97356 115.29276  L 335.143145 115.480532  L 336.312731 115.665726  L 337.482317 115.848399  L 338.651902 116.028605  L 339.821488 116.206397  L 340.991073 116.381826  L 342.160659 116.554941  L 343.330245 116.725791  L 344.49983 116.894423  L 345.669416 117.060883  L 346.839001 117.225213  L 348.008587 117.387458  L 349.178172 117.547659  L 350.347758 117.705857  L 351.517344 117.86209  L 352.686929 118.016398  L 353.856515 118.168818  L 355.0261 118.319385  L 356.195686 118.468136  L 357.365272 118.615105  L 358.534857 118.760325  L 359.704443 118.903829  L 360.874028 119.045648  L 362.043614 119.185814  L 363.213199 119.324357  L 364.382785 119.461306  L 365.552371 119.59669  L 366.721956 119.730537  L 367.891542 119.862875  L 369.061127 119.993728  L 370.230713 120.123125  L 371.400299 120.25109  L 372.569884 120.377647  L 373.73947 120.502822  L 374.909055 120.626636  L 376.078641 120.749115  L 377.248227 120.870279  L 378.417812 120.990151  L 379.587398 121.108753  L 380.756983 121.226105  L 381.926569 121.342227  L 383.096154 121.457141  L 384.26574 121.570865  L 385.435326 121.683418  L 386.604911 121.794819  L 387.774497 121.905088  L 388.944082 122.01424  L 390.113668 122.122294  L 391.283254 122.229268  L 392.452839 122.335177  L 393.622425 122.440038  L 394.79201 122.543868  L 395.961596 122.646682  L 397.131181 122.748495  L 398.300767 122.849323  L 399.470353 122.949179  L 400.639938 123.04808  L 401.809524 123.146038  L 402.979109 123.243068  L 404.148695 123.339184  L 405.318281 123.434398  L 406.487866 123.528724  L 407.657452 123.622174  L 408.827037 123.714761  L 409.996623 123.806498  L 411.166208 123.897396  L 412.335794 123.987467  L 413.50538 124.076723  L 414.674965 124.165176  L 415.844551 124.252835  L 417.014136 124.339713  L 418.183722 124.42582  L 419.353308 124.511167  L 420.522893 124.595763  L 421.692479 124.67962  L 422.862064 124.762747  L 424.03165 124.845153  L 425.201236 124.926849  L 426.370821 125.007844  L 427.540407 125.088147  L 428.709992 125.167767  " clip-path="url(#el_fitting_models-p651af1f0c3)" fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-line2d_26">
+    <path d="M 253.272154 88.375121  L 254.44174 87.800144  L 255.611326 87.236507  L 256.780911 86.683565  L 257.950497 86.140732  L 259.120082 85.607473  L 260.289668 85.083298  L 261.459254 84.567758  L 262.628839 84.06044  L 263.798425 83.560963  L 264.96801 83.068974  L 266.137596 82.584146  L 267.307181 82.106176  L 268.476767 81.634779  L 269.646353 81.169693  L 270.815938 80.71067  L 271.985524 80.257479  L 273.155109 79.809904  L 274.324695 79.36774  L 275.494281 78.930797  L 276.663866 78.498892  L 277.833452 78.071857  L 279.003037 77.64953  L 280.172623 77.231758  L 281.342208 76.818397  L 282.511794 76.409311  L 283.68138 76.004369  L 284.850965 75.603449  L 286.020551 75.206431  L 287.190136 74.813206  L 288.359722 74.423665  L 289.529308 74.037708  L 290.698893 73.655238  L 291.868479 73.27616  L 293.038064 72.900388  L 294.20765 72.527835  L 295.377236 72.158421  L 296.546821 71.792067  L 297.716407 71.428698  L 298.885992 71.068243  L 300.055578 70.710634  L 301.225163 70.355802  L 302.394749 70.003685  L 303.564335 69.654222  L 304.73392 69.307353  L 305.903506 68.963021  L 307.073091 68.621171  L 308.242677 68.281751  L 309.412263 67.944709  L 310.581848 67.609997  L 311.751434 67.277566  L 312.921019 66.94737  L 314.090605 66.619365  L 315.26019 66.293508  L 316.429776 65.969758  L 317.599362 65.648073  L 318.768947 65.328415  L 319.938533 65.010747  L 321.108118 64.69503  L 322.277704 64.381231  L 323.44729 64.069313  L 324.616875 63.759245  L 325.786461 63.450993  L 326.956046 63.144526  L 328.125632 62.839813  L 329.295217 62.536824  L 330.464803 62.235531  L 331.634389 61.935904  L 332.803974 61.637918  L 333.97356 61.341545  L 335.143145 61.04676  L 336.312731 60.753536  L 337.482317 60.461851  L 338.651902 60.171678  L 339.821488 59.882996  L 340.991073 59.595782  L 342.160659 59.310013  L 343.330245 59.025667  L 344.49983 58.742725  L 345.669416 58.461164  L 346.839001 58.180966  L 348.008587 57.90211  L 349.178172 57.624578  L 350.347758 57.34835  L 351.517344 57.073409  L 352.686929 56.799736  L 353.856515 56.527315  L 355.0261 56.256128  L 356.195686 55.986159  L 357.365272 55.717391  L 358.534857 55.449809  L 359.704443 55.183397  L 360.874028 54.918139  L 362.043614 54.654021  L 363.213199 54.391029  L 364.382785 54.129147  L 365.552371 53.868363  L 366.721956 53.608662  L 367.891542 53.350031  L 369.061127 53.092457  L 370.230713 52.835927  L 371.400299 52.580428  L 372.569884 52.325949  L 373.73947 52.072476  L 374.909055 51.819999  L 376.078641 51.568505  L 377.248227 51.317983  L 378.417812 51.068423  L 379.587398 50.819812  L 380.756983 50.57214  L 381.926569 50.325397  L 383.096154 50.079572  L 384.26574 49.834655  L 385.435326 49.590636  L 386.604911 49.347506  L 387.774497 49.105254  L 388.944082 48.863871  L 390.113668 48.623349  L 391.283254 48.383677  L 392.452839 48.144847  L 393.622425 47.906849  L 394.79201 47.669677  L 395.961596 47.43332  L 397.131181 47.19777  L 398.300767 46.96302  L 399.470353 46.729061  L 400.639938 46.495885  L 401.809524 46.263484  L 402.979109 46.031852  L 404.148695 45.800979  L 405.318281 45.570859  L 406.487866 45.341485  L 407.657452 45.112849  L 408.827037 44.884944  L 409.996623 44.657763  L 411.166208 44.431299  L 412.335794 44.205546  L 413.50538 43.980497  L 414.674965 43.756146  L 415.844551 43.532485  L 417.014136 43.309509  L 418.183722 43.087211  L 419.353308 42.865585  L 420.522893 42.644625  L 421.692479 42.424326  L 422.862064 42.204681  L 424.03165 41.985684  L 425.201236 41.76733  L 426.370821 41.549614  L 427.540407 41.332528  L 428.709992 41.116069  " clip-path="url(#el_fitting_models-p651af1f0c3)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="el_fitting_models-patch_8">
+    <path d="M 253.272154 129.370352  L 253.272154 36.913484  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-patch_9">
+    <path d="M 253.272154 129.370352  L 432.72 129.370352  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-text_26">
+    <g transform="translate(253.272154 32.913484) scale(0.085 -0.085)" fill="#17365d">
+     <defs>
+      <path id="el_fitting_models-LinLibertineOB-62" d="M 474 813  C 474 282 461 205 435 -38  C 512 -64 582 -83 653 -83  C 736 -13 800 70 858 192  C 1107 0 1498 -64 1792 -64  C 2502 -64 3251 634 3251 1555  C 3251 1914 3110 2278 2906 2515  C 2675 2778 2362 2842 2029 2842  C 1830 2842 1491 2618 1306 2483  L 1306 3731  C 1306 4147 1325 4384 1325 4384  C 1325 4442 1280 4467 1222 4467  C 986 4390 474 4320 19 4301  C 0 4224 6 4154 38 4096  C 442 4064 474 4051 474 3616  L 474 813  z M 1306 2227  C 1517 2362 1651 2387 1805 2387  C 2118 2387 2355 2099 2355 1472  C 2355 947 2266 205 1760 205  C 1568 205 1427 282 1306 429  L 1306 2227  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-43" d="M 2541 -64  C 3162 -64 3731 230 4166 800  C 4134 858 4026 934 3955 934  C 3501 435 2982 269 2534 269  C 1792 269 1203 1139 1203 2138  C 1203 3130 1715 3949 2477 3949  C 3360 3949 3648 3450 3814 2899  C 3891 2874 4013 2893 4090 2931  C 4058 3264 4006 3571 3949 3923  C 3622 3955 3334 4211 2547 4211  C 1293 4211 237 3424 237 2016  C 237 1414 493 704 1011 339  C 1421 45 1920 -64 2541 -64  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-6f" d="M 1664 2573  C 2099 2573 2394 2054 2394 1178  C 2394 403 2093 205 1862 205  C 1338 205 1133 992 1133 1466  C 1133 2054 1235 2573 1664 2573  z M 237 1325  C 237 486 896 -64 1760 -64  C 2208 -64 2586 64 2854 301  C 3174 589 3290 1024 3290 1382  C 3290 2214 2714 2842 1766 2842  C 1235 2842 838 2656 582 2368  C 339 2086 237 1702 237 1325  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-6e" d="M 1459 781  L 1459 2054  L 1459 2067  C 1709 2240 1971 2368 2086 2368  C 2342 2368 2534 2253 2534 1888  L 2534 819  C 2534 282 2432 224 2170 205  C 2131 166 2131 26 2170 -13  C 2438 -6 2643 0 2950 0  C 3302 0 3584 -6 3859 -13  C 3898 26 3898 166 3859 205  C 3469 224 3366 282 3366 819  L 3366 1818  C 3366 2522 3066 2842 2515 2842  C 2253 2842 1798 2554 1446 2317  C 1434 2541 1408 2733 1408 2733  C 1402 2810 1350 2842 1261 2842  C 1024 2778 640 2688 198 2630  C 186 2592 198 2464 211 2426  C 557 2387 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1331 0 1517 -6 1792 -13  C 1830 26 1830 166 1792 205  C 1523 230 1459 250 1459 781  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-64" d="M 2246 602  C 2112 493 1773 358 1702 358  C 1382 358 1133 717 1133 1466  C 1133 1805 1171 2099 1293 2298  C 1395 2470 1568 2573 1766 2573  C 1933 2573 2086 2554 2246 2342  L 2246 768  C 2246 710 2246 659 2246 602  z M 2266 307  C 2278 154 2298 45 2298 45  C 2298 -32 2355 -64 2445 -64  C 2682 0 3066 90 3507 147  C 3520 186 3507 314 3494 352  C 3142 384 3078 486 3078 851  L 3078 3731  C 3078 4147 3098 4384 3098 4384  C 3098 4442 3053 4467 2995 4467  C 2758 4390 2246 4320 1792 4301  C 1773 4224 1779 4141 1811 4083  C 2214 4051 2246 4045 2246 3603  L 2246 2765  C 2118 2810 1965 2842 1786 2842  C 960 2842 237 2118 237 1267  C 237 883 371 442 685 205  C 915 26 1075 -64 1434 -64  C 1606 -64 2080 218 2214 307  L 2266 307  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-75" d="M 3264 851  L 3264 1958  C 3264 2496 3277 2419 3277 2573  C 3277 2682 3251 2752 3213 2790  C 3098 2784 2970 2778 2848 2778  C 2669 2778 2253 2784 2003 2790  C 1965 2752 1965 2611 2003 2573  C 2330 2541 2432 2496 2432 1958  L 2432 768  C 2432 710 2432 646 2432 582  C 2176 416 1958 410 1850 410  C 1594 410 1402 435 1402 890  L 1402 1958  C 1402 2496 1414 2419 1414 2573  C 1414 2682 1389 2752 1350 2790  C 1235 2784 1101 2778 986 2778  C 653 2778 416 2784 141 2790  C 102 2752 102 2611 141 2573  C 435 2560 570 2496 570 1958  L 570 960  C 570 275 838 -64 1389 -64  C 1619 -64 2086 115 2451 326  C 2464 160 2483 45 2483 45  C 2483 -32 2541 -64 2630 -64  C 2867 0 3251 90 3693 147  C 3706 186 3693 314 3680 352  C 3328 384 3264 486 3264 851  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-69" d="M 1485 781  L 1485 2054  C 1485 2374 1510 2733 1510 2733  C 1510 2803 1453 2842 1363 2842  C 1178 2771 666 2720 224 2662  C 211 2624 224 2496 237 2458  C 582 2419 653 2374 653 2010  L 653 781  C 653 250 582 237 192 205  C 154 166 154 26 192 -13  C 461 -6 723 0 1069 0  C 1408 0 1670 -6 1946 -13  C 1984 26 1984 166 1946 205  C 1555 230 1485 250 1485 781  z M 621 3814  C 621 3603 774 3392 1030 3392  C 1318 3392 1485 3622 1485 3789  C 1485 3981 1338 4211 1069 4211  C 768 4211 621 4006 621 3814  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-74" d="M 403 2778  C 314 2771 211 2752 134 2682  L 134 2496  C 134 2464 141 2458 166 2458  L 582 2458  C 563 1811 563 992 563 672  C 563 448 614 230 755 115  C 896 -13 1133 -64 1286 -64  C 1638 -64 2029 115 2157 294  C 2157 371 2118 410 2042 474  C 1958 410 1798 384 1677 384  C 1536 384 1395 493 1395 813  C 1395 1133 1389 1818 1389 2458  L 2035 2458  C 2099 2458 2189 2483 2189 2541  L 2189 2739  C 2189 2765 2170 2778 2138 2778  L 1389 2778  L 1395 2995  C 1408 3418 1427 3718 1427 3718  C 1427 3757 1408 3770 1376 3770  C 1331 3770 1088 3699 992 3661  C 883 3616 691 3578 653 3520  C 608 3456 582 3283 582 2778  L 403 2778  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineOB-28" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-62" transform="translate(31.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-29" transform="translate(85.699982 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(117.199966 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(142.199951 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-43" transform="translate(167.199936 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-6f" transform="translate(237.799927 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-6e" transform="translate(292.899918 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-64" transform="translate(354.499908 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-75" transform="translate(410.599899 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-69" transform="translate(470.399887 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-74" transform="translate(502.599884 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="el_fitting_models-axes_3">
+   <g id="el_fitting_models-patch_10">
+    <path d="M 35.450563 266.148672  L 214.898408 266.148672  L 214.898408 173.691805  L 35.450563 173.691805  L 35.450563 266.148672  z " fill="none" />
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_5">
+    <g id="el_fitting_models-xtick_11">
+     <g id="el_fitting_models-line2d_27">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="35.450563" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_27">
+      <g transform="translate(28.909813 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_12">
+     <g id="el_fitting_models-line2d_28">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="70.636415" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_28">
+      <g transform="translate(64.095665 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_13">
+     <g id="el_fitting_models-line2d_29">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="105.822267" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_29">
+      <g transform="translate(99.281517 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_14">
+     <g id="el_fitting_models-line2d_30">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="141.008119" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_30">
+      <g transform="translate(134.467369 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_15">
+     <g id="el_fitting_models-line2d_31">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="176.193971" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_31">
+      <g transform="translate(169.653221 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_16">
+     <g id="el_fitting_models-line2d_32">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="211.379823" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_32">
+      <g transform="translate(204.839073 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(68.499969 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-35" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_33">
+     <g transform="translate(105.74161 289.061062) scale(0.084 -0.084)" fill="#1c1c1c">
+      <defs>
+       <path id="el_fitting_models-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#el_fitting_models-LinLibertineO-53" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(48.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(80.099976 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-70" transform="translate(124.799973 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(176.699966 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-68" transform="translate(201.699951 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(255.499939 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(300.199936 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-67" transform="translate(327.299927 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-68" transform="translate(377.299911 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(431.099899 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_6">
+    <g id="el_fitting_models-ytick_11">
+     <g id="el_fitting_models-line2d_33">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="239.114901" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_34">
+      <g transform="translate(19.635563 241.941675) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_12">
+     <g id="el_fitting_models-line2d_34">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="35.450563" y="205.464334" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_35">
+      <g transform="translate(19.635563 208.291108) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-30" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_36">
+     <g transform="translate(14.669438 230.017301) rotate(-90) scale(0.084 -0.084)" fill="#1c1c1c">
+      <use xlink:href="#el_fitting_models-LinLibertineO-53" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(145.099976 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(189.799973 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-patch_11">
+    <path d="M 139.305423 266.148672  L 211.379823 266.148672  L 211.379823 173.691805  L 139.305423 173.691805  z " clip-path="url(#el_fitting_models-pfbad181bf8)" fill="#f1ebdd" stroke="#f1ebdd" stroke-linejoin="miter" />
+   </g>
+   <g id="el_fitting_models-line2d_35">
+    <path d="M 139.305423 266.148672  L 139.305423 173.691805  " clip-path="url(#el_fitting_models-pfbad181bf8)" fill="none" stroke-dasharray="1.05,1.7325" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.05" />
+   </g>
+   <g id="el_fitting_models-line2d_36">
+    <path d="M 36.857997 239.78224  L 38.021475 240.325369  L 39.184954 240.86081  L 40.348433 241.388597  L 41.511912 241.908766  L 42.675391 242.421352  L 43.83887 242.926391  L 45.002348 243.423919  L 46.165827 243.913969  L 47.329306 244.396579  L 48.492785 244.871782  L 49.656264 245.339615  L 50.819743 245.800112  L 51.983222 246.253308  L 53.1467 246.699239  L 54.310179 247.137939  L 55.473658 247.569444  L 56.637137 247.993789  L 57.800616 248.411008  L 58.964095 248.821136  L 60.127573 249.224208  L 61.291052 249.62026  L 62.454531 250.009325  L 63.61801 250.391438  L 64.781489 250.766635  L 65.944968 251.13495  L 67.108446 251.496417  L 68.271925 251.851071  L 69.435404 252.198946  L 70.598883 252.540078  L 71.762362 252.874499  L 72.925841 253.202246  L 74.08932 253.523352  L 75.252798 253.837851  L 76.416277 254.145778  L 77.579756 254.447168  L 78.743235 254.742053  L 79.906714 255.030468  L 81.070193 255.312448  L 82.233671 255.588027  L 83.39715 255.857238  L 84.560629 256.120115  L 85.724108 256.376693  L 86.887587 256.627004  L 88.051066 256.871084  L 89.214544 257.108966  L 90.378023 257.340684  L 91.541502 257.56627  L 92.704981 257.78576  L 93.86846 257.999186  L 95.031939 258.206583  L 96.195418 258.407983  L 97.358896 258.60342  L 98.522375 258.792927  L 99.685854 258.976539  L 100.849333 259.154288  L 102.012812 259.326207  L 103.176291 259.492329  L 104.339769 259.652689  L 105.503248 259.807319  L 106.666727 259.956252  L 107.830206 260.099521  L 108.993685 260.237158  L 110.157164 260.369198  L 111.320642 260.495673  L 112.484121 260.616616  L 113.6476 260.732059  L 114.811079 260.842035  L 115.974558 260.946577  L 117.138037 261.045718  L 118.301516 261.13949  L 119.464994 261.227925  L 120.628473 261.311056  L 121.791952 261.388916  L 122.955431 261.461537  L 124.11891 261.52895  L 125.282389 261.591189  L 126.445867 261.648285  L 127.609346 261.700271  L 128.772825 261.747179  L 129.936304 261.789041  L 131.099783 261.825888  L 132.263262 261.857752  L 133.42674 261.884666  L 134.590219 261.906661  L 135.753698 261.923769  L 136.917177 261.936022  L 138.080656 261.943451  L 139.244135 261.946087  L 140.407614 261.943963  L 141.571092 261.937109  L 142.734571 261.925557  L 143.89805 261.909338  L 145.061529 261.888484  L 146.225008 261.863025  L 147.388487 261.832993  L 148.551965 261.798419  L 149.715444 261.759334  L 150.878923 261.715768  L 152.042402 261.667752  L 153.205881 261.615318  L 154.36936 261.558496  L 155.532838 261.497316  L 156.696317 261.43181  L 157.859796 261.362007  L 159.023275 261.287938  L 160.186754 261.209634  L 161.350233 261.127124  L 162.513712 261.040439  L 163.67719 260.949609  L 164.840669 260.854664  L 166.004148 260.755635  L 167.167627 260.65255  L 168.331106 260.54544  L 169.494585 260.434335  L 170.658063 260.319264  L 171.821542 260.200258  L 172.985021 260.077344  L 174.1485 259.950554  L 175.311979 259.819915  L 176.475458 259.685459  L 177.638936 259.547213  L 178.802415 259.405207  L 179.965894 259.25947  L 181.129373 259.110032  L 182.292852 258.95692  L 183.456331 258.800163  L 184.61981 258.639792  L 185.783288 258.475833  L 186.946767 258.308315  L 188.110246 258.137268  L 189.273725 257.96272  L 190.437204 257.784697  L 191.600683 257.60323  L 192.764161 257.418346  L 193.92764 257.230073  L 195.091119 257.038439  L 196.254598 256.843472  L 197.418077 256.645199  L 198.581556 256.443648  L 199.745034 256.238847  L 200.908513 256.030824  L 202.071992 255.819604  L 203.235471 255.605217  L 204.39895 255.387688  L 205.562429 255.167046  L 206.725908 254.943317  L 207.889386 254.716527  L 209.052865 254.486704  L 210.216344 254.253874  L 211.379823 254.018065  " clip-path="url(#el_fitting_models-pfbad181bf8)" fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-line2d_37">
+    <path d="M 36.857997 238.665849  L 38.021475 238.294061  L 39.184954 237.921759  L 40.348433 237.548944  L 41.511912 237.175617  L 42.675391 236.801779  L 43.83887 236.427432  L 45.002348 236.052577  L 46.165827 235.677217  L 47.329306 235.301351  L 48.492785 234.924981  L 49.656264 234.54811  L 50.819743 234.170738  L 51.983222 233.792866  L 53.1467 233.414497  L 54.310179 233.035631  L 55.473658 232.65627  L 56.637137 232.276416  L 57.800616 231.896069  L 58.964095 231.515231  L 60.127573 231.133904  L 61.291052 230.752088  L 62.454531 230.369786  L 63.61801 229.986999  L 64.781489 229.603728  L 65.944968 229.219974  L 67.108446 228.835739  L 68.271925 228.451024  L 69.435404 228.065831  L 70.598883 227.680161  L 71.762362 227.294015  L 72.925841 226.907395  L 74.08932 226.520303  L 75.252798 226.132739  L 76.416277 225.744705  L 77.579756 225.356202  L 78.743235 224.967232  L 79.906714 224.577796  L 81.070193 224.187895  L 82.233671 223.797532  L 83.39715 223.406706  L 84.560629 223.015421  L 85.724108 222.623676  L 86.887587 222.231473  L 88.051066 221.838814  L 89.214544 221.4457  L 90.378023 221.052133  L 91.541502 220.658113  L 92.704981 220.263643  L 93.86846 219.868722  L 95.031939 219.473354  L 96.195418 219.077539  L 97.358896 218.681278  L 98.522375 218.284574  L 99.685854 217.887426  L 100.849333 217.489837  L 102.012812 217.091808  L 103.176291 216.693341  L 104.339769 216.294435  L 105.503248 215.895094  L 106.666727 215.495318  L 107.830206 215.095108  L 108.993685 214.694467  L 110.157164 214.293394  L 111.320642 213.891893  L 112.484121 213.489963  L 113.6476 213.087606  L 114.811079 212.684823  L 115.974558 212.281617  L 117.138037 211.877987  L 118.301516 211.473936  L 119.464994 211.069465  L 120.628473 210.664575  L 121.791952 210.259267  L 122.955431 209.853542  L 124.11891 209.447403  L 125.282389 209.04085  L 126.445867 208.633884  L 127.609346 208.226507  L 128.772825 207.81872  L 129.936304 207.410524  L 131.099783 207.001921  L 132.263262 206.592912  L 133.42674 206.183498  L 134.590219 205.77368  L 135.753698 205.363461  L 136.917177 204.95284  L 138.080656 204.541819  L 139.244135 204.1304  L 140.407614 203.718583  L 141.571092 203.306371  L 142.734571 202.893763  L 143.89805 202.480762  L 145.061529 202.067369  L 146.225008 201.653585  L 147.388487 201.239411  L 148.551965 200.824848  L 149.715444 200.409898  L 150.878923 199.994562  L 152.042402 199.578841  L 153.205881 199.162736  L 154.36936 198.746249  L 155.532838 198.329381  L 156.696317 197.912132  L 157.859796 197.494505  L 159.023275 197.0765  L 160.186754 196.658119  L 161.350233 196.239362  L 162.513712 195.820232  L 163.67719 195.400728  L 164.840669 194.980853  L 166.004148 194.560608  L 167.167627 194.139993  L 168.331106 193.71901  L 169.494585 193.297661  L 170.658063 192.875945  L 171.821542 192.453865  L 172.985021 192.031422  L 174.1485 191.608616  L 175.311979 191.18545  L 176.475458 190.761923  L 177.638936 190.338038  L 178.802415 189.913795  L 179.965894 189.489196  L 181.129373 189.064241  L 182.292852 188.638932  L 183.456331 188.21327  L 184.61981 187.787257  L 185.783288 187.360892  L 186.946767 186.934178  L 188.110246 186.507116  L 189.273725 186.079706  L 190.437204 185.651949  L 191.600683 185.223848  L 192.764161 184.795403  L 193.92764 184.366615  L 195.091119 183.937485  L 196.254598 183.508014  L 197.418077 183.078204  L 198.581556 182.648055  L 199.745034 182.217569  L 200.908513 181.786747  L 202.071992 181.355589  L 203.235471 180.924097  L 204.39895 180.492272  L 205.562429 180.060115  L 206.725908 179.627628  L 207.889386 179.19481  L 209.052865 178.761664  L 210.216344 178.32819  L 211.379823 177.89439  " clip-path="url(#el_fitting_models-pfbad181bf8)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="el_fitting_models-patch_12">
+    <path d="M 35.450563 266.148672  L 35.450563 173.691805  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-patch_13">
+    <path d="M 35.450563 266.148672  L 214.898408 266.148672  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-text_37">
+    <g transform="translate(35.450563 169.691805) scale(0.085 -0.085)" fill="#17365d">
+     <defs>
+      <path id="el_fitting_models-LinLibertineOB-63" d="M 2701 557  C 2701 634 2688 755 2618 755  C 2362 518 2144 397 1958 397  C 1478 397 1101 742 1101 1510  C 1101 2221 1261 2573 1600 2573  C 1837 2573 1933 2323 1952 2118  C 1971 1946 2144 1818 2349 1818  C 2554 1818 2701 1978 2701 2176  C 2701 2464 2355 2842 1658 2842  C 902 2842 237 2234 237 1286  C 237 870 384 499 634 269  C 883 32 1171 -64 1632 -64  C 2016 -64 2458 205 2701 557  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-57" d="M 3674 3923  C 3558 3891 3373 3891 3290 3923  L 2381 1344  L 2330 1178  L 2272 1382  L 1574 3667  C 1504 3878 1741 3904 2048 3923  C 2086 3962 2086 4102 2048 4141  C 1811 4134 1171 4128 922 4128  C 659 4128 301 4134 64 4141  C 26 4102 26 3962 64 3923  C 314 3898 544 3853 640 3578  L 1843 70  C 1888 -64 1984 -77 2054 -77  C 2118 -77 2221 -64 2272 70  L 3232 2618  L 4211 70  C 4256 -51 4320 -77 4422 -77  C 4506 -77 4595 -51 4640 70  L 5843 3341  C 5978 3718 6234 3904 6515 3923  C 6554 3962 6554 4102 6515 4141  C 6304 4134 6080 4128 5862 4128  C 5600 4128 5299 4134 5062 4141  C 5024 4102 5024 3962 5062 3923  C 5427 3859 5549 3731 5472 3488  L 4749 1344  L 4666 1114  L 4576 1382  L 3674 3923  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-68" d="M 3379 819  L 3379 1818  C 3379 2522 3078 2842 2528 2842  C 2291 2842 1830 2605 1472 2374  L 1472 3731  C 1472 4147 1491 4384 1491 4384  C 1491 4442 1446 4467 1389 4467  C 1152 4390 640 4320 186 4301  C 166 4224 173 4154 205 4096  C 608 4064 640 4051 640 3616  L 640 813  C 640 282 538 224 147 205  C 109 166 109 26 147 -13  C 416 -6 698 0 1056 0  C 1357 0 1562 -6 1837 -13  C 1875 26 1875 166 1837 205  C 1568 224 1472 282 1472 813  L 1472 2118  C 1734 2291 1952 2368 2067 2368  C 2323 2368 2547 2253 2547 1888  L 2547 819  C 2547 282 2445 224 2182 205  C 2144 166 2144 26 2182 -13  C 2451 -6 2656 0 2963 0  C 3315 0 3597 -6 3872 -13  C 3910 26 3910 166 3872 205  C 3482 224 3379 282 3379 819  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-6d" d="M 1459 781  L 1459 2054  C 1459 2086 1453 2118 1453 2144  C 1702 2298 1933 2368 2042 2368  C 2298 2368 2490 2253 2490 1888  L 2490 819  C 2490 282 2387 224 2125 205  C 2086 166 2086 26 2125 -13  C 2394 -6 2598 0 2906 0  C 3213 0 3411 -6 3686 -13  C 3725 26 3725 166 3686 205  C 3430 224 3322 282 3322 819  L 3322 1818  C 3322 1971 3309 2099 3296 2163  C 3539 2291 3808 2368 3917 2368  C 4173 2368 4352 2253 4352 1888  L 4352 819  C 4352 282 4250 224 3987 205  C 3949 166 3949 26 3987 -13  C 4256 -6 4461 0 4768 0  C 5120 0 5402 -6 5677 -13  C 5715 26 5715 166 5677 205  C 5286 224 5184 282 5184 819  L 5184 1818  C 5184 2522 4928 2842 4378 2842  C 4141 2842 3597 2586 3226 2374  C 3130 2656 2874 2842 2502 2842  C 2272 2842 1805 2598 1440 2394  C 1427 2579 1408 2733 1408 2733  C 1402 2810 1350 2842 1261 2842  C 1024 2778 640 2688 198 2630  C 186 2592 198 2464 211 2426  C 557 2387 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1331 0 1517 -6 1792 -13  C 1830 26 1830 166 1792 205  C 1523 230 1459 250 1459 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineOB-28" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-63" transform="translate(31.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-29" transform="translate(77.099976 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(108.59996 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(133.599945 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-57" transform="translate(158.59993 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-68" transform="translate(261.399918 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-69" transform="translate(323.299911 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-74" transform="translate(355.499908 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-68" transform="translate(391.299896 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-61" transform="translate(453.19989 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-6d" transform="translate(503.799881 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="el_fitting_models-axes_4">
+   <g id="el_fitting_models-patch_14">
+    <path d="M 253.272154 266.148672  L 432.72 266.148672  L 432.72 173.691805  L 253.272154 173.691805  L 253.272154 266.148672  z " fill="none" />
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_7">
+    <g id="el_fitting_models-xtick_17">
+     <g id="el_fitting_models-line2d_38">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="253.272154" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_38">
+      <g transform="translate(251.388904 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_18">
+     <g id="el_fitting_models-line2d_39">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="298.470321" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_39">
+      <g transform="translate(296.587071 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_19">
+     <g id="el_fitting_models-line2d_40">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="343.668488" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_40">
+      <g transform="translate(341.785238 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <defs>
+        <path id="el_fitting_models-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#el_fitting_models-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-xtick_20">
+     <g id="el_fitting_models-line2d_41">
+      <g>
+       <use xlink:href="#el_fitting_models-m1ac8af61ce" x="388.866655" y="266.148672" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_41">
+      <g transform="translate(386.983405 278.302219) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_42">
+     <g transform="translate(320.81614 289.061062) scale(0.084 -0.084)" fill="#1c1c1c">
+      <defs>
+       <path id="el_fitting_models-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="el_fitting_models-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#el_fitting_models-LinLibertineO-53" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-68" transform="translate(48.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(102.299973 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-6c" transform="translate(146.999969 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-66" transform="translate(173.399963 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(204.399948 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(229.399933 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(279.999924 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-6e" transform="translate(324.699921 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-73" transform="translate(378.899918 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(417.899902 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(444.999893 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-79" transform="translate(476.599884 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-matplotlib.axis_8">
+    <g id="el_fitting_models-ytick_13">
+     <g id="el_fitting_models-line2d_42">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="257.174986" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_43">
+      <g transform="translate(243.005654 260.00176) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_14">
+     <g id="el_fitting_models-line2d_43">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="228.548382" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_44">
+      <g transform="translate(243.005654 231.375156) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-ytick_15">
+     <g id="el_fitting_models-line2d_44">
+      <g>
+       <use xlink:href="#el_fitting_models-m371172a152" x="253.272154" y="199.921778" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="el_fitting_models-text_45">
+      <g transform="translate(243.005654 202.748551) scale(0.081 -0.081)" fill="#1c1c1c">
+       <use xlink:href="#el_fitting_models-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="el_fitting_models-text_46">
+     <g transform="translate(238.039529 230.017301) rotate(-90) scale(0.084 -0.084)" fill="#1c1c1c">
+      <use xlink:href="#el_fitting_models-LinLibertineO-53" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(145.099976 0)" />
+      <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(189.799973 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="el_fitting_models-line2d_45">
+    <path d="M 428.315176 266.148672  L 428.315176 173.691805  " clip-path="url(#el_fitting_models-p76271f25c8)" fill="none" stroke-dasharray="1.05,1.7325" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.05" />
+   </g>
+   <g id="el_fitting_models-line2d_46">
+    <path d="M 253.272154 261.946087  L 255.080081 261.52903  L 256.888008 261.125575  L 258.695934 260.735049  L 260.503861 260.356837  L 262.311788 259.990373  L 264.119714 259.635136  L 265.927641 259.290645  L 267.735568 258.956455  L 269.543494 258.632154  L 271.351421 258.317356  L 273.159348 258.011705  L 274.967274 257.714866  L 276.775201 257.426528  L 278.583128 257.146397  L 280.391054 256.874201  L 282.198981 256.609682  L 284.006908 256.352599  L 285.814834 256.102724  L 287.622761 255.859843  L 289.430688 255.623754  L 291.238614 255.394268  L 293.046541 255.171204  L 294.854468 254.954393  L 296.662394 254.743674  L 298.470321 254.538897  L 300.278248 254.339917  L 302.086174 254.1466  L 303.894101 253.958818  L 305.702028 253.77645  L 307.509954 253.59938  L 309.317881 253.427502  L 311.125808 253.260713  L 312.933734 253.098918  L 314.741661 252.942024  L 316.549588 252.789948  L 318.357514 252.642609  L 320.165441 252.499931  L 321.973368 252.361844  L 323.781294 252.228282  L 325.589221 252.099185  L 327.397148 251.974495  L 329.205074 251.85416  L 331.013001 251.738131  L 332.820928 251.626366  L 334.628854 251.518825  L 336.436781 251.415472  L 338.244708 251.316276  L 340.052634 251.221211  L 341.860561 251.130254  L 343.668488 251.043387  L 345.476415 250.960595  L 347.284341 250.881871  L 349.092268 250.80721  L 350.900195 250.736611  L 352.708121 250.67008  L 354.516048 250.607628  L 356.323975 250.54927  L 358.131901 250.495029  L 359.939828 250.444932  L 361.747755 250.399014  L 363.555681 250.357315  L 365.363608 250.319885  L 367.171535 250.286779  L 368.979461 250.258064  L 370.787388 250.233813  L 372.595315 250.214111  L 374.403241 250.199056  L 376.211168 250.188754  L 378.019095 250.18333  L 379.827021 250.182922  L 381.634948 250.187684  L 383.442875 250.197792  L 385.250801 250.213443  L 387.058728 250.23486  L 388.866655 250.262296  L 390.674581 250.296037  L 392.482508 250.336409  L 394.290435 250.383783  L 396.098361 250.438588  L 397.906288 250.501317  L 399.714215 250.572544  L 401.522141 250.652942  L 403.330068 250.743302  L 405.137995 250.844573  L 406.945921 250.957895  L 408.753848 251.084667  L 410.561775 251.226624  L 412.369701 251.385969  L 414.177628 251.565561  L 415.985555 251.769222  L 417.793481 252.002258  L 419.601408 252.272403  L 421.409335 252.591728  L 423.217261 252.98103  L 425.025188 253.482456  L 425.47717 253.635337  L 425.600542 253.679728  L 425.723913 253.725407  L 425.847285 253.772466  L 425.970657 253.821011  L 426.094029 253.87116  L 426.217401 253.923049  L 426.340773 253.976835  L 426.464145 254.032697  L 426.587517 254.090848  L 426.710889 254.151537  L 426.834261 254.215064  L 426.957633 254.281791  L 427.081005 254.352167  L 427.204377 254.426754  L 427.327749 254.506277  L 427.451121 254.591697  L 427.574493 254.684332  L 427.697865 254.78608  L 427.821236 254.899854  L 427.944608 255.030555  L 428.06798 255.187736  L 428.191352 255.39602  L 428.314724 255.885032  " clip-path="url(#el_fitting_models-p76271f25c8)" fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-line2d_47">
+    <path d="M 253.272154 261.946087  L 255.080081 259.470007  L 256.888008 257.120844  L 258.695934 254.885334  L 260.503861 252.752296  L 262.311788 250.712217  L 264.119714 248.756926  L 265.927641 246.879354  L 267.735568 245.073337  L 269.543494 243.333465  L 271.351421 241.654964  L 273.159348 240.033591  L 274.967274 238.465562  L 276.775201 236.947482  L 278.583128 235.476293  L 280.391054 234.049229  L 282.198981 232.663778  L 284.006908 231.317651  L 285.814834 230.008756  L 287.622761 228.735174  L 289.430688 227.495139  L 291.238614 226.287023  L 293.046541 225.109321  L 294.854468 223.960637  L 296.662394 222.839675  L 298.470321 221.745228  L 300.278248 220.67617  L 302.086174 219.631449  L 303.894101 218.610079  L 305.702028 217.611136  L 307.509954 216.633751  L 309.317881 215.677108  L 311.125808 214.740438  L 312.933734 213.823012  L 314.741661 212.924146  L 316.549588 212.043189  L 318.357514 211.179527  L 320.165441 210.332576  L 321.973368 209.501784  L 323.781294 208.686623  L 325.589221 207.886593  L 327.397148 207.101218  L 329.205074 206.330044  L 331.013001 205.572636  L 332.820928 204.828583  L 334.628854 204.097488  L 336.436781 203.378973  L 338.244708 202.672677  L 340.052634 201.978254  L 341.860561 201.295371  L 343.668488 200.623711  L 345.476415 199.962967  L 347.284341 199.312848  L 349.092268 198.67307  L 350.900195 198.043363  L 352.708121 197.423466  L 354.516048 196.81313  L 356.323975 196.212111  L 358.131901 195.620178  L 359.939828 195.037107  L 361.747755 194.46268  L 363.555681 193.89669  L 365.363608 193.338935  L 367.171535 192.789221  L 368.979461 192.247359  L 370.787388 191.713169  L 372.595315 191.186474  L 374.403241 190.667104  L 376.211168 190.154896  L 378.019095 189.649691  L 379.827021 189.151333  L 381.634948 188.659675  L 383.442875 188.17457  L 385.250801 187.69588  L 387.058728 187.223469  L 388.866655 186.757203  L 390.674581 186.296957  L 392.482508 185.842604  L 394.290435 185.394025  L 396.098361 184.951103  L 397.906288 184.513724  L 399.714215 184.081778  L 401.522141 183.655157  L 403.330068 183.233756  L 405.137995 182.817474  L 406.945921 182.406213  L 408.753848 181.999876  L 410.561775 181.59837  L 412.369701 181.201604  L 414.177628 180.809488  L 415.985555 180.421938  L 417.793481 180.038868  L 419.601408 179.660197  L 421.409335 179.285844  L 423.217261 178.915733  L 425.025188 178.549787  L 425.47717 178.458943  L 425.600542 178.43419  L 425.723913 178.409457  L 425.847285 178.384742  L 425.970657 178.360047  L 426.094029 178.33537  L 426.217401 178.310712  L 426.340773 178.286073  L 426.464145 178.261453  L 426.587517 178.236851  L 426.710889 178.212268  L 426.834261 178.187704  L 426.957633 178.163159  L 427.081005 178.138632  L 427.204377 178.114125  L 427.327749 178.089635  L 427.451121 178.065165  L 427.574493 178.040713  L 427.697865 178.016279  L 427.821236 177.991864  L 427.944608 177.967468  L 428.06798 177.94309  L 428.191352 177.91873  L 428.314724 177.89439  " clip-path="url(#el_fitting_models-p76271f25c8)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="el_fitting_models-patch_15">
+    <path d="M 253.272154 266.148672  L 253.272154 173.691805  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-patch_16">
+    <path d="M 253.272154 266.148672  L 432.72 266.148672  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-text_47">
+    <g transform="translate(253.272154 169.691805) scale(0.085 -0.085)" fill="#17365d">
+     <defs>
+      <path id="el_fitting_models-LinLibertineOB-53" d="M 2694 4038  C 2342 4090 2208 4211 1613 4211  C 1318 4211 941 4115 678 3904  C 435 3712 262 3411 262 3104  C 262 2854 326 2554 474 2362  C 768 1965 1299 1741 1574 1555  C 1869 1350 2157 1094 2157 736  C 2157 416 1882 205 1491 205  C 1062 205 621 557 493 1139  C 384 1178 275 1146 173 1120  C 173 640 224 301 294 64  C 659 64 672 -64 1562 -64  C 1952 -64 2259 45 2528 282  C 2752 486 2963 781 2963 1178  C 2963 1510 2816 1734 2630 1946  C 2381 2221 2022 2419 1773 2547  C 1517 2675 1062 3008 1062 3373  C 1062 3731 1274 3949 1606 3949  C 2150 3949 2330 3456 2445 3034  C 2534 3008 2694 3008 2765 3066  C 2765 3405 2739 3667 2694 4038  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-72" d="M 1459 1715  C 1459 1946 1530 2035 1613 2138  C 1664 2195 1722 2246 1811 2246  C 1875 2246 1939 2189 1997 2118  C 2042 2067 2150 2016 2291 2016  C 2477 2016 2662 2214 2662 2483  C 2662 2650 2470 2842 2240 2842  C 2016 2842 1773 2650 1478 2227  L 1453 2227  C 1440 2419 1408 2733 1408 2733  C 1402 2784 1350 2842 1261 2842  C 954 2765 621 2669 198 2630  C 186 2592 198 2470 211 2432  C 557 2394 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1382 0 1645 -6 1920 -13  C 1958 26 1958 166 1920 205  C 1530 230 1459 250 1459 781  L 1459 1715  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-6c" d="M 640 813  C 640 282 538 224 147 205  C 109 166 109 26 147 -13  C 416 -6 698 0 1056 0  C 1408 0 1690 -6 1965 -13  C 2003 26 2003 166 1965 205  C 1574 224 1472 282 1472 813  L 1472 3731  C 1472 4147 1491 4384 1491 4384  C 1491 4442 1446 4467 1389 4467  C 1152 4390 640 4320 186 4301  C 166 4224 173 4154 205 4096  C 608 4064 640 4051 640 3616  L 640 813  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-65" d="M 1133 1760  C 1139 1984 1171 2221 1261 2355  C 1357 2502 1530 2573 1606 2573  C 1779 2573 2016 2406 2016 1894  C 2016 1856 2016 1773 2003 1760  L 1133 1760  z M 2758 826  C 2496 557 2150 486 1907 486  C 1408 486 1101 774 1101 1402  C 1101 1446 1107 1472 1107 1504  L 2643 1504  C 2797 1504 2829 1613 2829 1702  C 2829 2246 2618 2842 1677 2842  C 1005 2842 237 2246 237 1267  C 237 890 371 499 646 256  C 883 32 1197 -64 1658 -64  C 2099 -64 2534 160 2854 627  C 2854 710 2822 826 2758 826  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-4e" d="M 4038 0  C 4038 0 4006 454 4006 653  L 4006 3277  C 4006 3846 4115 3878 4563 3923  C 4602 3962 4602 4102 4563 4141  C 4250 4134 4141 4128 3872 4128  C 3578 4128 3450 4134 3130 4141  C 3091 4102 3091 3962 3130 3923  C 3578 3878 3686 3859 3686 3277  L 3686 1478  C 3686 1312 3603 1350 3514 1453  L 1818 3456  L 1248 4128  L 205 4141  C 166 4102 166 3962 205 3923  C 480 3904 672 3686 710 3520  L 710 851  C 710 282 602 250 154 205  C 115 166 115 26 154 -13  C 467 -6 589 0 870 0  C 1146 0 1267 -6 1587 -13  C 1626 26 1626 166 1587 205  C 1139 250 1030 269 1030 851  L 1030 2752  C 1030 2816 1043 2880 1082 2880  C 1107 2880 1165 2829 1229 2752  L 3373 205  C 3501 45 3629 -77 3629 -77  C 3859 -77 3917 -58 4038 0  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineOB-4c" d="M 2234 269  L 1850 269  C 1715 269 1626 390 1626 774  L 1626 3347  C 1626 3878 1805 3904 2157 3923  C 2221 3962 2221 4102 2157 4141  C 1632 4134 1440 4128 1184 4128  C 928 4128 198 4141 198 4141  C 134 4102 134 3962 198 3923  C 550 3904 730 3878 730 3347  L 730 781  C 730 250 550 224 198 205  C 134 166 134 26 198 -13  C 198 -13 934 0 1178 0  L 2611 0  C 2797 0 3379 -13 3379 -13  C 3443 307 3507 723 3546 1056  C 3482 1082 3347 1094 3270 1088  C 3142 627 2906 269 2234 269  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineOB-28" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-64" transform="translate(31.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-29" transform="translate(87.599976 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(119.09996 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(144.099945 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-53" transform="translate(169.09993 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-61" transform="translate(219.499924 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-74" transform="translate(270.099915 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-75" transform="translate(305.899902 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-72" transform="translate(365.69989 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-61" transform="translate(408.499878 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-62" transform="translate(459.099869 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-6c" transform="translate(513.299866 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-65" transform="translate(545.79985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-20" transform="translate(594.699844 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-4e" transform="translate(619.699829 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-4c" transform="translate(693.699814 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineOB-53" transform="translate(751.399811 0)" />
+    </g>
+   </g>
+   <g id="el_fitting_models-line2d_48">
+    <defs>
+     <path id="el_fitting_models-md9e550c598" d="M 0 2.25  C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099  C 2.012926 1.169055 2.25 0.596707 2.25 0  C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099  C 1.169055 -2.012926 0.596707 -2.25 0 -2.25  C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099  C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0  C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099  C -1.169055 2.012926 -0.596707 2.25 0 2.25  z " stroke-width="0.85" />
+    </defs>
+    <g clip-path="url(#el_fitting_models-p76271f25c8)">
+     <use xlink:href="#el_fitting_models-md9e550c598" x="367.061982" y="250.288785" fill="#ffffff" stroke="#007f86" stroke-width="0.85" />
+    </g>
+   </g>
+  </g>
+  <g id="el_fitting_models-legend_1">
+   <g id="el_fitting_models-line2d_49">
+    <path d="M 70.019086 6.48  L 77.511586 6.48  L 85.004086 6.48  " fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="el_fitting_models-text_48">
+    <g transform="translate(88.649086 9.315) scale(0.081 -0.081)" fill="#1c1c1c">
+     <defs>
+      <path id="el_fitting_models-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineO-4c" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(52.799988 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-66" transform="translate(97.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(128.499969 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(160.09996 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(185.099945 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(229.799942 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-67" transform="translate(280.399933 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(330.399918 0)" />
+    </g>
+   </g>
+   <g id="el_fitting_models-line2d_50">
+    <path d="M 128.34668 6.48  L 135.83918 6.48  L 143.33168 6.48  " fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="el_fitting_models-text_49">
+    <g transform="translate(146.97668 9.315) scale(0.081 -0.081)" fill="#1c1c1c">
+     <defs>
+      <path id="el_fitting_models-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineO-52" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(58.699997 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-67" transform="translate(85.799988 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-68" transform="translate(135.799973 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(189.59996 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(221.199951 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(246.199936 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-64" transform="translate(290.899933 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-67" transform="translate(341.499924 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-65" transform="translate(391.499908 0)" />
+    </g>
+   </g>
+   <g id="el_fitting_models-line2d_51">
+    <path d="M 191.622867 6.48  L 199.115367 6.48  L 206.607867 6.48  " fill="none" stroke-dasharray="1.05,1.7325" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.05" />
+   </g>
+   <g id="el_fitting_models-text_50">
+    <g transform="translate(210.252867 9.315) scale(0.081 -0.081)" fill="#1c1c1c">
+     <defs>
+      <path id="el_fitting_models-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineO-46" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(48.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(75.599976 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(107.199966 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6c" transform="translate(132.199951 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(158.599945 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6d" transform="translate(185.699936 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(264.699921 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(291.799911 0)" />
+    </g>
+   </g>
+   <g id="el_fitting_models-patch_17">
+    <path d="M 245.761242 9.315  L 260.746242 9.315  L 260.746242 3.645  L 245.761242 3.645  z " fill="#f1ebdd" />
+   </g>
+   <g id="el_fitting_models-text_51">
+    <g transform="translate(264.391242 9.315) scale(0.081 -0.081)" fill="#1c1c1c">
+     <use xlink:href="#el_fitting_models-LinLibertineO-46" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6f" transform="translate(48.499985 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-72" transform="translate(98.899979 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6d" transform="translate(136.099976 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-61" transform="translate(215.09996 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6c" transform="translate(260.799957 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(287.199951 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-66" transform="translate(312.199936 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(343.199921 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(370.299911 0)" />
+    </g>
+   </g>
+   <g id="el_fitting_models-line2d_52">
+    <g>
+     <use xlink:href="#el_fitting_models-md9e550c598" x="313.753148" y="6.48" fill="#ffffff" stroke="#007f86" stroke-width="0.85" />
+    </g>
+   </g>
+   <g id="el_fitting_models-text_52">
+    <g transform="translate(324.890648 9.315) scale(0.081 -0.081)" fill="#1c1c1c">
+     <defs>
+      <path id="el_fitting_models-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="el_fitting_models-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#el_fitting_models-LinLibertineO-42" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6c" transform="translate(58.799988 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-61" transform="translate(85.199982 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-63" transform="translate(130.899979 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6b" transform="translate(173.699966 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-20" transform="translate(224.899963 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-73" transform="translate(249.899948 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6f" transform="translate(288.899933 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6c" transform="translate(339.299927 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-69" transform="translate(365.699921 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-74" transform="translate(392.799911 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6f" transform="translate(424.399902 0)" />
+     <use xlink:href="#el_fitting_models-LinLibertineO-6e" transform="translate(474.799896 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="el_fitting_models-pe2db655c67">
+   <rect x="35.450563" y="36.913484" width="179.447846" height="92.456867" />
+  </clipPath>
+  <clipPath id="el_fitting_models-p651af1f0c3">
+   <rect x="253.272154" y="36.913484" width="179.447846" height="92.456867" />
+  </clipPath>
+  <clipPath id="el_fitting_models-pfbad181bf8">
+   <rect x="35.450563" y="173.691805" width="179.447846" height="92.456867" />
+  </clipPath>
+  <clipPath id="el_fitting_models-p76271f25c8">
+   <rect x="253.272154" y="173.691805" width="179.447846" height="92.456867" />
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,78 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# DispersiveHydrodynamics.jl
+
+> Predict the edges of a dispersive wave train, check when the prediction fails, or test a periodic carrier for slow instability. The Julia routines return speeds, profiles, invariants and diagnostics in named fields.
+
+## Start with a known step
+
+Use Julia 1.10 or later with DispersiveHydrodynamics in the active environment. Follow the [quick start](https://waterwavelab.org/docs/DispersiveHydrodynamics/index.md) for WaterWaveRegistry installation. The [model catalogue](https://waterwavelab.org/docs/DispersiveHydrodynamics/models.md) and [structured models](https://waterwavelab.org/docs/DispersiveHydrodynamics/models.json) give equations and assumptions. Consult the [mathematical manual](https://waterwavelab.org/docs/DispersiveHydrodynamics/manual.pdf) and [bibliography](docs/refs.bib) for derivations and attribution.
+
+The unit KdV step of Gurevich and Pitaevskii (1974) tests the normalization. Compare it with the fitting method of El (2005). The check includes a larger shallow-water step that fails the monotonicity test of Hoefer (2014).
+
+```julia
+using DispersiveHydrodynamics
+
+step_solution = kdv_riemann_solve(1.0, 0.0)
+edges = el_dsw_fit(KdVModel(), 1.0, 0.0)
+r = edges.admissibility
+@assert r isa AdmissibilityReport && r.admissible
+@assert r.ordering_ok && r.convexity_ok && r.monotonicity_ok
+@assert (edges.s_minus, edges.s_plus) == (-6, 4)
+@assert edges.a_solitary == step_solution.a_plus == 2
+failed = sgn_bore_exact_fit(1.5, 1.0).admissibility
+@assert !failed.monotonicity_ok && !failed.admissible
+println((reason=failed.first_failure, notes=failed.notes))
+```
+
+## Conventions that change the result
+
+Use `θ_x = k, θ_t = −ω`. The phase speed is `ω/k`, the group speed is `∂ω/∂k` and the elliptic parameter is the modulus squared. Use one consistent length, time and mass system. The recipes are scaled. Give spatial states from left to right. The spatially ordered speeds `s⁻, s⁺` are `s_minus, s_plus`. Check `orientation` to locate the harmonic edge. For a moving pulse give backgrounds in order of encounter.
+
+Use total depth and velocity for shallow water, density and phase gradient for defocusing nonlinear Schrödinger modulation and lower depth fraction and lower minus upper velocity for two layers. The optimized M3β model of Clamond et al. (2017) uses `b = β_DWW / 2` with `b = 1/15`. When converting a Kawahara problem add `k√(gh)` to its moving-frame frequency to recover the laboratory value.
+
+Check `wave_type` and the full `AdmissibilityReport`. Preserve `first_failure` and `notes`. Treat failed speeds as formal and repeat `:unchecked` calculations with checks on. An absent shelf, invalid shift or unknown height can be `NaN`. Check the domain, family and branch before retrying a rejected input. For unrelated left and right currents, split the Riemann problem before fitting.
+
+## Stability and precision
+
+Use `z = σ k²/(ρg) = Bo (kh)²` for the carrier, with `Bo = σ/(ρgh²)`. Exclude Wilton ripples and the long-wave resonance before applying the criterion of Lighthill (1965) with the induced mean of Whitham (1967). The default check ends at harmonic eight. For positive `z` a complete search includes every integer `n ⩾ 2` with `n z < 1`. Require `near_resonance == :none` for an ordinary stability classification. The flags for zero dispersion or zero nonlinearity indicate a degenerate sign test.
+
+```julia
+using DispersiveHydrodynamics
+
+z = wilton_resonance_bond(1.0)
+pole = capillary_gravity_stability(1.0, z)
+@assert pole.near_resonance == :wilton_2 && isnan(pole.omega2)
+stable = capillary_gravity_stability(1.0, 0.0)
+@assert stable.near_resonance == :none && !stable.unstable
+```
+
+Choose `Float32`, `Float64`, `Double64` or `BigFloat` consistently for model coefficients, states and grids. The next recipe needs DoubleFloats. Build data from integer ratios or parse decimal strings at the target precision. The scalar threshold and shallow-water speed preserve the types below. The 256-bit gravity root agreed to 75 decimal places with a finer numerical reference. Accuracy elsewhere depends on conditioning, tolerances and resolution.
+
+```julia
+using DispersiveHydrodynamics
+using DoubleFloats: Double64
+
+setprecision(BigFloat, 256) do
+    for T in (Double64, BigFloat)
+        x = finite_depth_bf_threshold(T)
+        b = sgn_bore_exact_fit(T(6)/5, one(T))
+        @assert x isa T && b.s_plus isa T && b.admissibility.admissible
+        @assert T(136)/100 < x < T(137)/100
+    end
+end
+```
+
+## Choose a worked decision
+
+Read [fitting and the BBM failure](https://waterwavelab.org/docs/DispersiveHydrodynamics/tutorial-el-fitting.md) and [depth ratios and piston data](https://waterwavelab.org/docs/DispersiveHydrodynamics/tutorial-sgn-m3beta-bores.md) for bore speeds. Continue with [capillary radiation](https://waterwavelab.org/docs/DispersiveHydrodynamics/tutorial-nonconvex-capillary.md), [induced mean flow](https://waterwavelab.org/docs/DispersiveHydrodynamics/tutorial-averaged-lagrangian.md) and [pulse transmission](https://waterwavelab.org/docs/DispersiveHydrodynamics/tutorial-soliton-dsw-tunneling.md). Execute each page’s five blocks in order.
+
+## Find the interface
+
+Use [models and dispersion](https://waterwavelab.org/docs/DispersiveHydrodynamics/models-dispersion.md) for parameter choices, [integrable solutions](https://waterwavelab.org/docs/DispersiveHydrodynamics/integrable-whitham.md) for local wave states, [edge fitting](https://waterwavelab.org/docs/DispersiveHydrodynamics/el-dsw-fitting.md) for a single train and [nonconvex waves](https://waterwavelab.org/docs/DispersiveHydrodynamics/nonconvex-dsw.md) for radiation or internal bores.
+
+Consult [averaged action](https://waterwavelab.org/docs/DispersiveHydrodynamics/averaged-lagrangian.md) for periodic profiles, modulation speeds and stability. Use [phenomena and interfaces](https://waterwavelab.org/docs/DispersiveHydrodynamics/phenomena-bridges.md) for transmission, shoaling, direct simulations and the optional DispersiveWaterWaves, VariationalWaves and WaveTimeSteppers packages. Load the corresponding package to activate its extension.
+
+## Local reproducibility
+
+Use the [README](README.md), [operating conventions](AGENTS.md), [task guide](docs/agent/SKILL.md) and [validation record](VALIDATION.md). The [examples](docs/examples), [measurements](docs/numbers.json), [figure data](docs/data) and [manual source](docs/manual/manual.typ) preserve the reference calculations. Report model, frame, units, inputs, precision, flags and residuals. Distinguish a finite-time measurement from a limiting speed and a periodic end state from a connecting orbit.

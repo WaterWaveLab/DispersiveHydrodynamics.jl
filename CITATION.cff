@@ -1,0 +1,14 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+cff-version: 1.2.0
+message: "Please cite DispersiveHydrodynamics.jl when using it in research or teaching."
+title: "DispersiveHydrodynamics.jl"
+version: "0.1.0"
+date-released: "2026-12-31"
+license: "AGPL-3.0-only"
+repository-code: "https://github.com/WaterWaveLab/DispersiveHydrodynamics.jl"
+url: "https://waterwavelab.org/docs/DispersiveHydrodynamics/"
+authors:
+  - family-names: "Dutykh"
+    given-names: "Denys"
+    email: "contact@waterwavelab.org"
+    website: "https://waterwavelab.org"
