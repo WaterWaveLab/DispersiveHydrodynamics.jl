@@ -23,8 +23,6 @@ Pkg.activate("dispersive-hydrodynamics"; shared=true)
 Pkg.add("DispersiveHydrodynamics")
 ```
 
-For a local checkout, use `Pkg.develop(path=".")` from the package directory in place of the final command.
-
 ## Predict a width before running Julia
 
 The scaled equation of [Korteweg and de Vries (1895)](@cite:Korteweg1895) is `u_t + 6u u_x + u_xxx = 0`. For the step from one to zero, the left edge travels at [kdvUnitSMinus](@number:kdvUnitSMinus) and the right edge at [kdvUnitSPlus](@number:kdvUnitSPlus). Their separation grows by ten length units per unit time. The left wavenumber is [kdvUnitWavenumber](@number:kdvUnitWavenumber) and the solitary crest rises [kdvUnitAmplitude](@number:kdvUnitAmplitude) above the right state.
